@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop — TRACE</title>
+  <meta name="description" content="Shop TRACE premium location-inspired caps. The Georgia Collection is available now.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="container">
+      <a href="index.html" class="nav-logo">TRACE</a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="story.html">Our Story</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="reviews.html">Reviews</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme"></button>
+        <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <section class="shop-header">
+    <div class="container">
+      <h1>Shop</h1>
+      <p class="section-sub">Premium caps inspired by the places you call home.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="shop-filters">
+        <button class="filter-btn active">All</button>
+        <button class="filter-btn">Countries</button>
+        <button class="filter-btn">States</button>
+        <button class="filter-btn">Cities</button>
+      </div>
+
+      <div class="product-grid">
+        <div class="product-card">
+          <div class="product-card-image">
+            <img src="assets/images/product-1.png" alt="Georgia Classic Cap">
+          </div>
+          <div class="product-card-body">
+            <p style="font-size:0.7rem;text-transform:uppercase;letter-spacing:1.5px;color:var(--text-muted);margin-bottom:4px;">Georgia</p>
+            <h3 class="product-card-title">Georgia Classic Cap</h3>
+            <p class="product-card-desc">Clean. Timeless. Everyday essential.</p>
+            <p class="product-card-price">$39</p>
+            <button class="btn btn-primary add-to-cart" data-product="Georgia Classic Cap">Add to Cart</button>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-card-image">
+            <img src="assets/images/product-2.png" alt="Georgia Vintage Edition">
+          </div>
+          <div class="product-card-body">
+            <p style="font-size:0.7rem;text-transform:uppercase;letter-spacing:1.5px;color:var(--text-muted);margin-bottom:4px;">Georgia</p>
+            <h3 class="product-card-title">Georgia Vintage Edition</h3>
+            <p class="product-card-desc">Distressed finish. Retro details.</p>
+            <p class="product-card-price">$44</p>
+            <button class="btn btn-primary add-to-cart" data-product="Georgia Vintage Edition">Add to Cart</button>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-card-image">
+            <img src="assets/images/product-3.png" alt="Georgia Premium Edition">
+          </div>
+          <div class="product-card-body">
+            <p style="font-size:0.7rem;text-transform:uppercase;letter-spacing:1.5px;color:var(--text-muted);margin-bottom:4px;">Georgia</p>
+            <h3 class="product-card-title">Georgia Premium Edition</h3>
+            <p class="product-card-desc">Elevated materials. Embroidery detail.</p>
+            <p class="product-card-price">$54</p>
+            <button class="btn btn-primary add-to-cart" data-product="Georgia Premium Edition">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="coming-soon">
+        <h3>Coming Soon</h3>
+        <div class="coming-soon-list">
+          <span class="coming-soon-item">Texas</span>
+          <span class="coming-soon-item">California</span>
+          <span class="coming-soon-item">Florida</span>
+          <span class="coming-soon-item">London</span>
+          <span class="coming-soon-item">Lagos</span>
+          <span class="coming-soon-item">Accra</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="nav-logo">TRACE</span>
+          <p>Wear Where You're From</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="story.html">Our Story</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Info</h4>
+          <ul class="footer-links">
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms &amp; Conditions</a></li>
+            <li><a href="#">Return Policy</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Newsletter</h4>
+          <p style="font-size:0.8rem;opacity:0.6;margin-bottom:12px;">Be the first to know when your location launches.</p>
+          <form class="footer-newsletter" id="newsletter-form">
+            <input type="email" placeholder="Your email" required>
+            <button class="btn" type="submit">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 TRACE. All rights reserved.</span>
+        <span>Wear Where You're From</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-overlay" id="cart-modal">
+    <div class="modal">
+      <button class="modal-close" id="modal-close">&times;</button>
+      <h2 id="modal-product-name">Georgia Origin Cap</h2>
+      <p>Leave your details and we'll reach out to complete your order.</p>
+      <form class="modal-form" id="cart-form">
+        <input type="text" id="cart-name" placeholder="Full Name" required>
+        <input type="email" id="cart-email" placeholder="Email Address" required>
+        <input type="text" id="cart-location" placeholder="Your Location">
+        <select id="cart-size" required>
+          <option value="" disabled selected>Select Size</option>
+          <option value="S/M">S/M</option>
+          <option value="L/XL">L/XL</option>
+          <option value="OSFM">One Size Fits Most</option>
+        </select>
+        <button class="btn btn-primary" type="submit">Send Inquiry</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
