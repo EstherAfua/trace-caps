@@ -301,6 +301,12 @@ input, select, textarea { font: inherit; }
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
   gap: 32px;
+  justify-content: center;
+}
+
+.product-grid:has(:nth-child(2):last-child) {
+  grid-template-columns: repeat(2, 320px);
+  justify-content: center;
 }
 
 .product-card {
