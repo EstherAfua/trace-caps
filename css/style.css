@@ -92,6 +92,12 @@ input, select, textarea { font: inherit; }
   text-transform: uppercase;
 }
 
+.nav-logo-img {
+  height: 32px;
+  width: auto;
+  display: block;
+}
+
 .nav-links {
   display: flex;
   gap: 32px;
@@ -117,17 +123,6 @@ input, select, textarea { font: inherit; }
   align-items: center;
   gap: 16px;
 }
-
-.theme-toggle {
-  background: none;
-  font-size: 1.1rem;
-  color: var(--text-muted);
-  transition: color var(--transition);
-  padding: 4px;
-  line-height: 1;
-}
-
-.theme-toggle:hover { color: var(--accent); }
 
 .nav-hamburger {
   display: none;
@@ -1044,3 +1039,32 @@ input, select, textarea { font: inherit; }
 .text-center { text-align: center; }
 .mt-20 { margin-top: 20px; }
 .mb-20 { margin-bottom: 20px; }
+
+/* ---- Floating Theme Toggle ---- */
+.floating-theme-toggle {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 3000;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--white);
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+  border: none;
+  cursor: pointer;
+  transition: background var(--transition), transform 0.2s ease;
+}
+
+.floating-theme-toggle:hover {
+  transform: scale(1.05);
+}
+
+[data-theme="dark"] .floating-theme-toggle {
+  background: var(--accent);
+}

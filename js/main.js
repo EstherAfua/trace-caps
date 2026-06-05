@@ -1,6 +1,6 @@
 document.addEventListener('DOMContentLoaded', () => {
   // ---- Dark/Light mode toggle ----
-  const themeToggle = document.getElementById('theme-toggle');
+  const themeToggle = document.getElementById('floating-theme-toggle');
   const html = document.documentElement;
   const sun = '\u2600\uFE0F';
   const moon = '\uD83C\uDF19';
